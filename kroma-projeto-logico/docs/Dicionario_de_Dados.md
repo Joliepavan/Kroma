@@ -87,20 +87,3 @@ Tabela associativa entre `Operador` e `Lote`.
 | `Lote` — `Cepa` | A descrição informa uma ligação direta e cardinalidade (1,n) no lado de `Cepa`, mas não define uma tabela `Cepa` nem as chaves necessárias para implementá-la. |
 | `Lote` — `E_Conduzido` — `Operador` | N:N, resolvido por `E_Conduzido`; a descrição informa cardinalidade (1,n) para ambos os lados. |
 
-## Pontos do modelo que precisam de confirmação
-
-- `id_sensor` aparece duas vezes visualmente em `Parametro+Leituras`. Foi
-  registrado uma única vez, pois uma tabela relacional não pode ter duas
-  colunas com o mesmo nome. A descrição não permite saber se as duas linhas
-  representam relacionamentos diferentes que exigiriam FKs distintas.
-- `id_leitura` não foi marcado como chave na descrição fornecida. Por isso,
-  este dicionário não o declara PK; a chave primária de
-  `Parametro_Leituras` foi registrada conforme os atributos indicados como
-  chave (`parametro_medido` e `id_sensor`).
-- O texto da entidade `Lote` contém `cepacepa`; foi normalizado para o atributo
-  `cepa`, marcado como único conforme a descrição. Como também é citado um
-  relacionamento com uma possível tabela `Cepa`, é necessário confirmar se
-  `cepa` é somente atributo de `Lote` ou uma entidade separada. Se for tabela,
-  sua PK e a FK correspondente em `Lote` ainda precisam ser definidas.
-- `data_hora` foi mantido em `Sensor`, onde aparece na lista de atributos
-  fornecida. Sua finalidade não foi especificada.
