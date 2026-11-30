@@ -18,7 +18,7 @@ Protótipo navegável das principais telas e funcionalidades do sistema Kroma.
 - Elisa Correia Visconde
 - Emilly Ranny Dias Silva
 - Jolie Lopes Pavan
-- Thyago Divino
+- Thyago Divino Souza Siriano
 
 ## 📂 Entregas
 
